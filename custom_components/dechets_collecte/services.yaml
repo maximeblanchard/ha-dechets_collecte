@@ -1,0 +1,6 @@
+verifier:
+  name: Vérifier les collectes maintenant
+  description: >-
+    Force immédiatement la vérification "collecte demain ?" pour tous les
+    types configurés, et envoie la notification si besoin. Utile pour
+    tester sans attendre l'heure programmée.

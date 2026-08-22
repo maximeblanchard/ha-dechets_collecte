@@ -1,0 +1,12 @@
+{
+  "domain": "dechets_collecte",
+  "name": "Collecte des d\u00e9chets",
+  "codeowners": ["@maximeblanchard"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/maximeblanchard/ha-dechets_collecte",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/maximeblanchard/ha-dechets_collecte/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

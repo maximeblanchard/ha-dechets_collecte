@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "New collection type",
+        "description": "One collection type = one entry (e.g. Household waste, Cardboard). Add the integration again for each type.",
+        "data": {
+          "name": "Name (e.g. Household waste, Cardboard)",
+          "notify_target": "Notification service (notify.xxx)",
+          "hour": "Daily check time",
+          "schedule": "JSON schedule (paste your file's content)"
+        }
+      }
+    },
+    "error": {
+      "invalid_json": "The provided text is not valid JSON.",
+      "invalid_month": "One of the month names is not recognized (janvier, fevrier, mars, avril, mai, juin, juillet, aout, septembre, octobre, novembre, decembre).",
+      "invalid_days": "Each month must be a list of integers between 1 and 31."
+    },
+    "abort": {
+      "already_configured": "A collection type with this name already exists."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update this collection type",
+        "description": "Paste the new yearly schedule here, or change the notification target/time.",
+        "data": {
+          "name": "Name",
+          "notify_target": "Notification service (notify.xxx)",
+          "hour": "Daily check time",
+          "schedule": "JSON schedule"
+        }
+      }
+    },
+    "error": {
+      "invalid_json": "The provided text is not valid JSON.",
+      "invalid_month": "One of the month names is not recognized (janvier, fevrier, mars, avril, mai, juin, juillet, aout, septembre, octobre, novembre, decembre).",
+      "invalid_days": "Each month must be a list of integers between 1 and 31."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "collecte_demain": {
+        "name": "Collection tomorrow"
+      }
+    },
+    "sensor": {
+      "prochaine_collecte": {
+        "name": "Next collection"
+      }
+    }
+  }
+}

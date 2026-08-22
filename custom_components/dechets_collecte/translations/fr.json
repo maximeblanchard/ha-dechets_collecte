@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nouveau type de collecte",
+        "description": "Un type de collecte = une entrée (ex: Poubelles, Cartons). Ajoutez l'intégration à nouveau pour chaque type.",
+        "data": {
+          "name": "Nom (ex: Poubelles, Cartons)",
+          "notify_target": "Service de notification (notify.xxx)",
+          "hour": "Heure de vérification quotidienne",
+          "schedule": "Calendrier JSON (collez le contenu de votre fichier)"
+        }
+      }
+    },
+    "error": {
+      "invalid_json": "Le texte fourni n'est pas un JSON valide.",
+      "invalid_month": "Un des noms de mois n'est pas reconnu (janvier, fevrier, mars, avril, mai, juin, juillet, aout, septembre, octobre, novembre, decembre).",
+      "invalid_days": "Chaque mois doit être une liste de nombres entiers entre 1 et 31."
+    },
+    "abort": {
+      "already_configured": "Un type de collecte avec ce nom existe déjà."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Mettre à jour ce type de collecte",
+        "description": "C'est ici qu'on colle le nouveau calendrier chaque année, ou qu'on change le téléphone/l'heure de notification.",
+        "data": {
+          "name": "Nom",
+          "notify_target": "Service de notification (notify.xxx)",
+          "hour": "Heure de vérification quotidienne",
+          "schedule": "Calendrier JSON"
+        }
+      }
+    },
+    "error": {
+      "invalid_json": "Le texte fourni n'est pas un JSON valide.",
+      "invalid_month": "Un des noms de mois n'est pas reconnu (janvier, fevrier, mars, avril, mai, juin, juillet, aout, septembre, octobre, novembre, decembre).",
+      "invalid_days": "Chaque mois doit être une liste de nombres entiers entre 1 et 31."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "collecte_demain": {
+        "name": "Collecte demain"
+      }
+    },
+    "sensor": {
+      "prochaine_collecte": {
+        "name": "Prochaine collecte"
+      }
+    }
+  }
+}
